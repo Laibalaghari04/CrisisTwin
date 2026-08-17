@@ -1,0 +1,1 @@
+"""Validated HTTP response contracts."""
